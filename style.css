@@ -37,7 +37,7 @@ img {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  background-image: url(/public/images/achievement-image.png);
+  background-image: url(/assets/images/achievement-image.png);
   background-repeat: no-repeat;
   object-fit: cover;
   align-items: center;
