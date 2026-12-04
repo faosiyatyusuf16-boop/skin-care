@@ -46,9 +46,8 @@ header {
   text-align: center;
 }
 
-.text-and-bookings h1{
+.text-and-bookings h1 {
   font-weight: 400;
-  width: 350px;
-  display: block;
-  text-align: center;
+  width: 200px;
+  margin: auto;
 }
