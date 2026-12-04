@@ -167,6 +167,11 @@ img {
   color: var(--color-text-black);
 }
 
+#brand-colloration {
+  display: flex;
+  gap: 10px;
+}
+
 #video-promotion {
   display: flex;
   flex-direction: column;
