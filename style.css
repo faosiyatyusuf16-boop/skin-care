@@ -177,3 +177,335 @@ header {
   line-height: 120%;
   color: var(--color-white);
 }
+
+#doctors {
+  display: flex;
+  flex-direction: column;
+  padding-inline: 32px;
+  gap: 60px;
+}
+
+#doctors .title {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+#doctors .items {
+  display: grid;
+  grid-template-columns: repeat(1, auto);
+  gap: 60px;
+}
+
+.title h5 {
+  font-family: var(--font-lato);
+  font-size: 15px;
+  font-weight: var(--font-weight-regular);
+  text-align: center;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: var(--color-secondary-blue);
+}
+
+.title h4 {
+  font-family: var(--font-marcellus);
+  font-size: 30px;
+  font-weight: var(--font-weight-regular);
+  text-align: center;
+  line-height: 120%;
+  letter-spacing: -1%;
+  text-transform: capitalize;
+  color: var(--text-color-black);
+}
+
+#doctors .item {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.item .item-image {
+  border: 5px solid var(--color-accent);
+}
+
+.item .item-image-blue {
+  border: 5px solid var(--color-button);
+}
+
+.item .item-description {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: center;
+}
+
+.item-description h5 {
+  font-family: var(--font-lato);
+  font-weight: var(--font-weight-regular);
+  line-height: 100%;
+  text-align: center;
+  font-size: 16px;
+  text-transform: uppercase;
+  color: var(--color-text-gray);
+}
+
+.item-description h5 {
+  font-family: var(--font-marcellus);
+  font-weight: var(--font-weight-regular);
+  line-height: 120%;
+  text-align: center;
+  font-size: 24px;
+  text-transform: capitalize;
+  color: var(--color-text-black);
+}
+
+#brand-colloration {
+  display: flex;
+  gap: 10px;
+}
+
+#video-promotion {
+  display: flex;
+  flex-direction: column;
+}
+
+.video {
+  background-image: url(/assets/images/video-promotion-image-mobile.png);
+  width: 375px;
+  height: 417px;
+  object-fit: contain;
+  background-position: center;
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+
+.video img {
+  width: 75px;
+  height: 72px;
+}
+
+.bookingform {
+  background-image: url(/assets/images/Background.png);
+  width: 375px;
+  height: 590px;
+  object-fit: contain;
+  background-position: center;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  display: flex;
+}
+
+.bookingform .forms {
+  width: 325px;
+  gap: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bookingform .content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  text-align: center;
+}
+
+.bookingform a {
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  font-family: var(--font-marcellus);
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 3%;
+  font-weight: var(--font-weight-regular);
+  cursor: pointer;
+  padding-inline: 1px;
+  display: flex;
+  gap: 4px;
+  width: 152px;
+  height: 29px;
+}
+
+.content h4 {
+  font-family: var(--font-marcellus);
+  font-weight: var(--font-weight-regular);
+  font-size: 40px;
+  line-height: 120%;
+  letter-spacing: -1%;
+  text-transform: capitalize;
+  color: var(--color-white);
+}
+
+.content .form {
+  display: grid;
+  gap: 12px;
+  grid-template-rows: repeat(4, 40px);
+  grid-template-columns: repeat(1);
+}
+
+.form input {
+  padding: 10px;
+  background-color: #1a1a1a3f;
+  border: none;
+  outline: none;
+  border-bottom: 2px solid var(--color-white);
+}
+
+.form input::placeholder {
+  font-family: var(--font-lato);
+  font-weight: 300px;
+  font-size: 16px;
+  color: var(--color-white);
+  line-height: 140%;
+}
+
+.form select {
+  padding: 10px;
+  background-color: #1a1a1a3f;
+  border: none;
+  outline: none;
+  border-bottom: 2px solid var(--color-white);
+}
+
+.form option {
+  font-family: var(--font-lato);
+  font-weight: 300px;
+  font-size: 16px;
+  color: var(--color-white);
+  line-height: 140%;
+}
+
+@media (min-width: 768px) {
+  body {
+    gap: 100px;
+  }
+
+  #achievement {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-image: url(/assets/images/tablet-achievement-image.png);
+  }
+
+  #achievement .items {
+    width: 532px;
+    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    grid-template-rows: repeat(2, auto);
+  }
+
+  .title h5 {
+    font-size: 20px;
+  }
+
+  .title h4 {
+    font-size: 54px;
+  }
+
+  #video-promotion {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .video {
+    background-image: url(/assets/images/video-promotion-tablet.png);
+    width: 768px;
+  }
+
+  .bookingform {
+    background-image: url(/assets/images/Background.png);
+    width: 768px;
+    height: 590px;
+  }
+
+  .bookingform .forms {
+    width: 521px;
+  }
+
+  .content h4 {
+    font-size: 54px;
+  }
+
+  .content .form {
+    grid-template-rows: repeat(2, 40px);
+    grid-template-columns: repeat(2, auto);
+  }
+}
+
+@media (min-width: 1440px) {
+  body {
+    gap: 190px;
+  }
+
+  #achievement {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-image: url(/assets/images/achievement-image-desktop.png);
+  }
+
+  #achievement .items {
+    width: 1208px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  #doctors {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .title {
+    width: 1208px;
+  }
+
+  .title h5 {
+    font-size: 24px;
+  }
+
+  .title h4 {
+    font-size: 60px;
+  }
+
+  #doctors .items {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 1208px;
+  }
+
+  #video-promotion {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .bookingform {
+    background-image: url(/assets/images/Background.png);
+    width: 768px;
+    height: 590px;
+  }
+
+  .bookingform .forms {
+    align-items: start;
+    width: 521px;
+  }
+
+  .content h4 {
+    font-size: 60px;
+    text-align: left;
+  }
+
+  .content .form {
+    grid-template-rows: repeat(2, 40px);
+    grid-template-columns: repeat(2, auto);
+  }
+}
