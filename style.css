@@ -30,6 +30,7 @@ header {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  background-repeat: no-repeat;
   background-color: var(--color-Primary-blue);
   background-image: url(/assets/images/header-image-mobile.png);
 }
