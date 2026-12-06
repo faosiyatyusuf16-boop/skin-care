@@ -25,6 +25,343 @@ img {
   --color-text-gray: #adadad;
 }
 
+header {
+  height: 1181px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: var(--color-Primary-blue);
+  background-image: url(/assets/images/header-image-mobile.png);
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  gap: 10px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  width: 150px;
+}
+
+.header-right img {
+  width: 30px;
+  height: 30px;
+}
+
+.bottom-part {
+  display: flex;
+  padding-right: 32px;
+  padding-left: 32px;
+  gap: 463px;
+  flex-direction: column;
+}
+
+.text-and-bookings {
+  display: flex;
+  flex-direction: column;
+  gap: 110px;
+}
+
+.bookings {
+  display: flex;
+  gap: 60px;
+  flex-direction: column;
+}
+
+.bookings .bookings-textImage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.bookings-textImage span {
+  color: var(--color-secondary-blue);
+  display: block;
+  text-align: center;
+  font-size: 20px;
+  font-family: var(--font-lato);
+  font-weight: var(--font-weight-regular);
+}
+
+.text-and-bookings h1 {
+  font-weight: var(--font-weight-regular);
+  font-family: var(--font-marcellus);
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: -4%;
+}
+
+.button {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  width: 165px;
+  height: 48px;
+  padding-top: 12px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  display: flex;
+  gap: 6px;
+  border-radius: 40px;
+  border: 1.5px solid #519dbc;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-marcellus);
+  font-weight: var(--font-weight-regular);
+  font-size: 16px;
+  letter-spacing: 3%;
+  line-height: 100%;
+}
+
+.button span {
+  font-family: var(--font-lato);
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 139%;
+  text-align: center;
+}
+
+.play-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.bookings-paragraph {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bookings-paragraph .paragraph-line {
+  border-top: 3px solid #adadad;
+}
+
+.bookings-paragraph-icon {
+  display: flex;
+  gap: 16px;
+}
+
+.bookings-paragraph-icon img {
+  width: 24px;
+  height: 24px;
+}
+
+.bookings-paragraph-icon p {
+  color: #5c5c5c;
+  font-family: var(--font-lato);
+  font-size: 18px;
+  line-height: 139%;
+  font-weight: 300;
+}
+
+#service {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+  padding-inline: 32px;
+}
+
+#service .title {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+#service .items {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.title h4 {
+  font-weight: var(--font-weight-regular);
+  font-family: var(--font-marcellus);
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: -4%;
+}
+
+.title h5 {
+  color: var(--color-secondary-blue);
+  display: block;
+  text-align: center;
+  font-size: 20px;
+  font-family: var(--font-lato);
+  font-weight: var(--font-weight-regular);
+}
+
+.items .item {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.item .description {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.description h4 {
+  font-family: var(--font-marcellus);
+  font-weight: var(--font-weight-regular);
+  line-height: 120%;
+  text-align: center;
+  font-size: 24px;
+  letter-spacing: -1%;
+  text-transform: capitalize;
+  color: #25b8af;
+}
+
+.description p {
+  font-family: var(--font-lato);
+  font-weight: 300;
+  line-height: 154%;
+  text-align: center;
+  font-size: 18px;
+  text-transform: capitalize;
+  color: var(--color-text-gray);
+}
+
+.item .blue h4 {
+  color: #519dbc;
+}
+
+.item .pink h4 {
+  color: var(--color-accent);
+}
+
+#about {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 80px;
+}
+
+#about .content {
+  display: grid;
+  gap: 62px;
+  grid-template-columns: repeat(1, auto);
+  grid-template-rows: repeat(1, auto);
+}
+
+.content-text {
+  display: flex;
+  padding-right: 32px;
+  padding-left: 32px;
+  gap: 60px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content-image {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+}
+
+.content-text .overview {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.content-text .book-now {
+  width: 275px;
+  height: 57px;
+  padding-top: 16px;
+  padding-right: 40px;
+  padding-bottom: 16px;
+  padding-left: 40px;
+  gap: 6px;
+  display: flex;
+  border-radius: 40px;
+  background-color: #519dbc;
+  align-items: center;
+  justify-content: center;
+}
+
+.overview .title {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.overview p {
+  font-family: var(--font-lato);
+  font-weight: 300;
+  line-height: 154%;
+  text-align: center;
+  font-size: 16px;
+  color: var(--color-text-gray);
+}
+
+#about .title h4 {
+  font-weight: var(--font-weight-regular);
+  font-family: var(--font-marcellus);
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: -4%;
+  color: #1a1a1a;
+}
+
+.title h5 {
+  color: var(--color-secondary-blue);
+  display: block;
+  text-align: center;
+  font-size: 20px;
+  font-family: var(--font-lato);
+  font-weight: var(--font-weight-regular);
+}
+
+.book-now p {
+  font-family: var(--font-marcellus);
+  font-size: 20px;
+  font-weight: var(--font-weight-regular);
+  line-height: 100%;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.image-bg {
+  background-color: #519dbc;
+  width: 375px;
+  height: 490px;
+  opacity: 0.7;
+  position: relative;
+}
+
+.image-left {
+  position: absolute;
+  left: -30px;
+  bottom: 95px;
+}
+
+.image-right {
+  position: absolute;
+  bottom: 95px;
+  right: -30px;
+}
+
+.image-bg img {
+  width: 200px;
+  height: 300px;
+}
+
 @media (min-width: 375px) {
   body {
     display: flex;
@@ -157,7 +494,7 @@ img {
   color: var(--color-text-gray);
 }
 
-.item-description h5 {
+.item-description h4 {
   font-family: var(--font-marcellus);
   font-weight: var(--font-weight-regular);
   line-height: 120%;
